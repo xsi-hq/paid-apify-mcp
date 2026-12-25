@@ -1,0 +1,22 @@
+{
+  "name": "paid-apify-mcp",
+  "version": "1.0.0",
+  "description": "Local stdio MCP server for 22 paid XSI-Ai Apify Actors. The buyer supplies their own Apify token and pays on Apify.",
+  "type": "module",
+  "bin": {
+    "paid-apify-mcp": "src/server.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xsi-hq/paid-apify-mcp.git"
+  },
+  "homepage": "https://xsi-ai.com",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node checks/mcp-check.js"
+  }
+}
